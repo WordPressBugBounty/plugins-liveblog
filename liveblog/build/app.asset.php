@@ -3,7 +3,9 @@
 		'react',
 		'react-dom',
 		'react-jsx-runtime',
-		'wp-i18n'
+		'wp-date',
+		'wp-i18n',
+		'wp-keycodes'
 	),
-	'version' => '1ab110af0124d7f69cab'
+	'version' => 'cce0bee619bb11567709'
 );
