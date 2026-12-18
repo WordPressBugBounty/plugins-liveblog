@@ -7,5 +7,5 @@
 		'wp-i18n',
 		'wp-keycodes'
 	),
-	'version' => 'cce0bee619bb11567709'
+	'version' => '95890a8615d9485ed504'
 );
